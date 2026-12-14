@@ -27,10 +27,12 @@ metadata:
   categories: Productivity
   allow-multiple: "false"
 icon: https://raw.githubusercontent.com/paperclipai/paperclip/master/ui/public/favicon.svg
-repoURL: https://github.com/paperclipai/paperclip/tree/master/packages/mcp-server
-runtime: npx
-npxConfig:
-  package: "@paperclipai/mcp-server@latest"
+repoURL: https://github.com/NigelVanHattum/paperclip-mcp
+runtime: containerized
+containerizedConfig:
+  image: ghcr.io/nigelvanhattum/paperclip-mcp:latest
+  port: 8000
+  path: "/mcp"
 toolPreview:
   - name: paperclipMe
     description: Get the current authenticated Paperclip actor details.
